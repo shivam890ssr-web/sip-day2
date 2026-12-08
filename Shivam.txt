@@ -1,1 +1,3 @@
-Shivam Singh Rajpoot
+Full Name : Shivam Singh Rajpoot
+Enrollment Number : BTMC25O1132
+Today I learned how to use Git and Github , create repositories , make commits , push changes , and create pull requests.
